@@ -1,6 +1,6 @@
 <mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) iodraw/3.6.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17" pages="2">
   <diagram id="self-evolution-loop" name="自进化闭环">
-    <mxGraphModel dx="1818" dy="1123" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="2040" math="0" shadow="0">
+    <mxGraphModel dx="1102" dy="681" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="2040" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -513,7 +513,7 @@
           <mxGeometry y="-10" relative="1" as="geometry" />
         </mxCell>
         <mxCell id="XCASE" value="&lt;b&gt;编号：reg_mx8p2i6a0124454f&lt;/b&gt;&lt;br&gt;&lt;b&gt;01 案例沉淀：失败经验与规则&lt;/b&gt;&lt;br&gt;&lt;br&gt;&lt;b&gt;失败经验（本轮实际复现）&lt;/b&gt;&lt;br&gt;F1 取消行被计入：D 9999 已取消仍参与；subtotal 13979 vs 6470&lt;br&gt;F2 行小计未乘数量：A 1990 vs 3980（数量 2）&lt;br&gt;F3 券平均分摊：1000/4=250/行；C 不可券、D 取消也分到；期望 A728/B272/C0&lt;br&gt;F4 运费按券前小计：13979≥5900→0；应按券后 5470&amp;lt;5900→600&lt;br&gt;F5 非法输入未抛错：负数 / 非整数 / 折扣大于商品金额未拒绝&lt;br&gt;F6 会员接口未实现：0/7 基线，不是失败经验&lt;br&gt;F7 批量接口未实现：0/4 基线，不是失败经验&lt;br&gt;&lt;br&gt;&lt;b&gt;规则 v2（7 条 / 5 标签）&lt;/b&gt;&lt;br&gt;R1 整数分 + 输入校验 [protection]：防 0.1 元浮点差 1 分&lt;br&gt;R2 排除取消 / 零数量 [valid]：防 D 9999 抬高小计跨 5900&lt;br&gt;R3 小计=单价×数量 + 上限 [protection]：防 A 未乘 2、金额溢出&lt;br&gt;R4 可用券行 / 比例 / 余分 [rounding]：防 C 分券、余分不稳&lt;br&gt;R5 先会员后券 [sequence]：防折前分券导致负净额&lt;br&gt;R6 最终净额判运费 [net]：防 64 九折 57.60 误免运费&lt;br&gt;R7 无券 / 空单 / 全取消 / 封顶 / 输入 [protection]：防封顶失效、分摊对不上&lt;br&gt;&lt;br&gt;&lt;b&gt;状态&lt;/b&gt;&lt;br&gt;候选 v1 pol_mx8p7na… candidate；生效 v2 pol_mx8p997… active&lt;br&gt;eval_mx8p9b5… pass；release_mx8p9c… active&lt;br&gt;规则文件 self-evolution-coding.mdc" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;fontSize=11;" parent="1" vertex="1">
-          <mxGeometry x="1040" y="617" width="477" height="1503" as="geometry" />
+          <mxGeometry x="1040" y="617" width="477" height="372" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
