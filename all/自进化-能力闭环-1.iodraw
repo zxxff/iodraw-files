@@ -68,7 +68,7 @@
           <mxGeometry x="400" y="1486" width="240" height="100" as="geometry" />
         </mxCell>
         <mxCell id="J2" value="保留候选&#xa;不发布，继续调整&#xa;或等待更多证据" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" parent="1" vertex="1">
-          <mxGeometry x="760" y="1498" width="220" height="80" as="geometry" />
+          <mxGeometry x="760" y="1496" width="220" height="80" as="geometry" />
         </mxCell>
         <mxCell id="M" value="发布规则（生效）&#xa;写入项目规则文件，带版本 / hash&#xa;发布前必须有一次通过的评测&#xa;每个任务默认最多发布一个候选；可回滚" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="370" y="1626" width="300" height="96" as="geometry" />
