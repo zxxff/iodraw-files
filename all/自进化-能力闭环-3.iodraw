@@ -41,7 +41,7 @@
           <mxGeometry x="330" y="1068" width="380" height="670" as="geometry" />
         </mxCell>
         <mxCell id="ruleGroupLabel" value="规则沉淀（可选）：值得固化才进入" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=14;fontStyle=1;" parent="1" vertex="1">
-          <mxGeometry x="340" y="1068" width="360" height="20" as="geometry" />
+          <mxGeometry x="272" y="1074" width="244" height="20" as="geometry" />
         </mxCell>
         <mxCell id="Q" value="是否值得固化为规则？&#xa;（不是每个任务都需要）" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="400" y="1090" width="240" height="84" as="geometry" />
