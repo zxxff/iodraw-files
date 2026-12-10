@@ -713,7 +713,7 @@
           <mxGeometry x="1300" y="420" width="340" height="110" as="geometry" />
         </mxCell>
         <mxCell id="R4C6" value="经验：会员回归（同一经验）；规则：—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1300" y="530" width="340" height="110" as="geometry" />
+          <mxGeometry x="1300" y="540" width="340" height="110" as="geometry" />
         </mxCell>
         <mxCell id="R5C6" value="经验：—；规则：候选 v1（未生效）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=10;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1300" y="640" width="340" height="110" as="geometry" />
