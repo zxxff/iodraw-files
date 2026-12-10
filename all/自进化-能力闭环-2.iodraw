@@ -258,80 +258,80 @@
     </mxGraphModel>
   </diagram>
   <diagram id="example01" name="01 例子：规则沉淀">
-    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1039" dy="609" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1200" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="XT" value="01 编码例子：从一张订单到一条 coding 规则" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="XT" value="01 编码例子：从一张订单到一条 coding 规则" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;" parent="1" vertex="1">
           <mxGeometry x="60" y="10" width="760" height="36" as="geometry" />
         </mxCell>
-        <mxCell id="X1" value="01 订单结算失败&#xa;有效商品 64.70 → 用券 54.70 → 未满 59 → 运费 6 → 应付 60.70&#xa;原程序算成 129.79" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+        <mxCell id="X1" value="01 订单结算失败&#xa;有效商品 64.70 → 用券 54.70 → 未满 59 → 运费 6 → 应付 60.70&#xa;原程序算成 129.79" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="80" y="60" width="420" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="X2" value="沉淀经验（案例）&#xa;排除取消/零数量；按数量求小计；券只分可用券行、按折后净额分摊；按最终净额判运费" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+        <mxCell id="X2" value="沉淀经验（案例）&#xa;排除取消/零数量；按数量求小计；券只分可用券行、按折后净额分摊；按最终净额判运费" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="80" y="180" width="420" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="X3" value="同一回归：0/6 失败 → 修复后 6/6 通过&#xa;（代码证据，不是规则）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+        <mxCell id="X3" value="同一回归：0/6 失败 → 修复后 6/6 通过&#xa;（代码证据，不是规则）" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="80" y="310" width="420" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="X4" value="值得固化为规则？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+        <mxCell id="X4" value="值得固化为规则？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="170" y="420" width="240" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="X13" value="不沉淀：直接收尾&#xa;settle + report" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+        <mxCell id="X13" value="不沉淀：直接收尾&#xa;settle + report" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
           <mxGeometry x="560" y="420" width="300" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="X5" value="沉淀规则（候选）&#xa;v1 纯文字清单 → 补 [check:...] → v2 可评测候选&#xa;适用条件：含商品行 / 数量 / 会员或比例折扣 / 券 / 运费门槛&#xa;检查项：valid / sequence / net / rounding / protection&#xa;候选不生效；v1 仍 candidate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" vertex="1" parent="1">
+        <mxCell id="X5" value="沉淀规则（候选）&#xa;v1 纯文字清单 → 补 [check:...] → v2 可评测候选&#xa;适用条件：含商品行 / 数量 / 会员或比例折扣 / 券 / 运费门槛&#xa;检查项：valid / sequence / net / rounding / protection&#xa;候选不生效；v1 仍 candidate" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="80" y="540" width="420" height="140" as="geometry" />
         </mxCell>
-        <mxCell id="X8" value="对照：基线 vs 候选 v2&#xa;基线：normal + empty（现行规则为空）→ 3 个故障全漏&#xa;候选：+ valid / sequence / net / rounding / protection → 3/3 发现&#xa;目标故障：取消行仍收费 / 会员前分券 / 折前判断运费&#xa;保护：正确实现 + 旧订单行为 → 不退化" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" vertex="1" parent="1">
+        <mxCell id="X8" value="对照：基线 vs 候选 v2&#xa;基线：normal + empty（现行规则为空）→ 3 个故障全漏&#xa;候选：+ valid / sequence / net / rounding / protection → 3/3 发现&#xa;目标故障：取消行仍收费 / 会员前分券 / 折前判断运费&#xa;保护：正确实现 + 旧订单行为 → 不退化" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="560" y="540" width="360" height="150" as="geometry" />
         </mxCell>
-        <mxCell id="X10" value="评测门禁&#xa;target 改善 + guard 不退化 + 无执行异常" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" vertex="1" parent="1">
+        <mxCell id="X10" value="评测门禁&#xa;target 改善 + guard 不退化 + 无执行异常" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="80" y="710" width="420" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="X14" value="评测不通过：保留候选&#xa;调整后重测，不发布" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" vertex="1" parent="1">
+        <mxCell id="X14" value="评测不通过：保留候选&#xa;调整后重测，不发布" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=12;" parent="1" vertex="1">
           <mxGeometry x="560" y="720" width="300" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="X11" value="发布 v2&#xa;写入 self-evolution-coding.mdc&#xa;v1 仍 candidate；可回滚" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" vertex="1" parent="1">
+        <mxCell id="X11" value="发布 v2&#xa;写入 self-evolution-coding.mdc&#xa;v1 仍 candidate；可回滚" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="80" y="830" width="420" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="X12" value="后续批量结算会话&#xa;读取规则 + 实际采用&#xa;显式读取 ≠ 宿主自动加载" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" vertex="1" parent="1">
+        <mxCell id="X12" value="后续批量结算会话&#xa;读取规则 + 实际采用&#xa;显式读取 ≠ 宿主自动加载" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=13;" parent="1" vertex="1">
           <mxGeometry x="80" y="960" width="420" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="XN1" value="经验 ≠ 规则&#xa;经验：这次怎么修（案例）&#xa;规则：以后同类任务查什么（检查项）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;fontSize=12;" vertex="1" parent="1">
+        <mxCell id="XN1" value="经验 ≠ 规则&#xa;经验：这次怎么修（案例）&#xa;规则：以后同类任务查什么（检查项）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;fontSize=12;" parent="1" vertex="1">
           <mxGeometry x="560" y="180" width="360" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="XN2" value="发布 ≠ 加载&#xa;发布＝写规则文件&#xa;加载＝新会话读取并采用" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;fontSize=12;" vertex="1" parent="1">
+        <mxCell id="XN2" value="发布 ≠ 加载&#xa;发布＝写规则文件&#xa;加载＝新会话读取并采用" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;align=left;verticalAlign=top;fontSize=12;" parent="1" vertex="1">
           <mxGeometry x="560" y="960" width="360" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="XE1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X1" target="X2">
+        <mxCell id="XE1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X1" target="X2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X2" target="X3">
+        <mxCell id="XE2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X2" target="X3" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X3" target="X4">
+        <mxCell id="XE3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X3" target="X4" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X4" target="X5">
+        <mxCell id="XE4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X4" target="X5" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE4l" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" parent="XE4">
-          <mxGeometry x="0" y="-10" relative="1" as="geometry" />
+        <mxCell id="XE4l" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="XE4" vertex="1">
+          <mxGeometry y="-10" relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X4" target="X13">
+        <mxCell id="XE5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X4" target="X13" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE5l" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" parent="XE5">
-          <mxGeometry x="0" y="-10" relative="1" as="geometry" />
+        <mxCell id="XE5l" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="XE5" vertex="1">
+          <mxGeometry y="-10" relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X5" target="X8">
+        <mxCell id="XE6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X5" target="X8" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE6l" value="同一批用例" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" parent="XE6">
-          <mxGeometry x="0" y="-10" relative="1" as="geometry" />
+        <mxCell id="XE6l" value="同一批用例" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="XE6" vertex="1">
+          <mxGeometry y="-10" relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X8" target="X10">
+        <mxCell id="XE7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X8" target="X10" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="530" y="615" />
@@ -339,19 +339,19 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="XE8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X10" target="X11">
+        <mxCell id="XE8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X10" target="X11" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE8l" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" parent="XE8">
-          <mxGeometry x="0" y="-10" relative="1" as="geometry" />
+        <mxCell id="XE8l" value="是" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="XE8" vertex="1">
+          <mxGeometry y="-10" relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X10" target="X14">
+        <mxCell id="XE9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X10" target="X14" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE9l" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" parent="XE9">
-          <mxGeometry x="0" y="-10" relative="1" as="geometry" />
+        <mxCell id="XE9l" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="XE9" vertex="1">
+          <mxGeometry y="-10" relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X14" target="X5">
+        <mxCell id="XE10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X14" target="X5" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="540" y="765" />
@@ -359,10 +359,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="XE10l" value="调整候选" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" parent="XE10">
-          <mxGeometry x="0" y="-10" relative="1" as="geometry" />
+        <mxCell id="XE10l" value="调整候选" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="XE10" vertex="1">
+          <mxGeometry y="-10" relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="XE11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" edge="1" parent="1" source="X11" target="X12">
+        <mxCell id="XE11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;" parent="1" source="X11" target="X12" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
