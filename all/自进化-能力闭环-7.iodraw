@@ -258,7 +258,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="example01" name="01 例子：同一闭环">
-    <mxGraphModel dx="1581" dy="977" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="2200" math="0" shadow="0">
+    <mxGraphModel dx="1212" dy="749" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="2200" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
