@@ -258,7 +258,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="example01" name="01 例子：同一闭环">
-    <mxGraphModel dx="1818" dy="1123" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="2600" math="0" shadow="0">
+    <mxGraphModel dx="3018" dy="1123" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1400" pageHeight="2600" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -511,6 +511,21 @@
         </mxCell>
         <mxCell id="eQNol" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="eQNo" vertex="1">
           <mxGeometry y="-10" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="KW8iGvbRUMhKwabHoLJ9-1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="-1081" y="1101" width="1280" height="560" as="geometry" />
+        </mxCell>
+        <mxCell id="KW8iGvbRUMhKwabHoLJ9-2" value="01 案例沉淀清单（编号：具体内容）" style="text;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="-1061" y="1106" width="760" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="KW8iGvbRUMhKwabHoLJ9-3" value="案例沉淀的失败经验&#xa;F1：取消行被计入：D 9999 抬高小计 13979，正确 6470&#xa;F2：数量未乘：A 行小计 1990，正确 3980&#xa;F3：券平均分：C/D 也分券；期望 A728 / B272 / C0&#xa;F4：运费按券前：算成 0，正确 600（券后净额 5470）&#xa;F5：非法输入未抛错：负数 / 非整数未拒绝&#xa;F6：会员接口未实现（新任务基线，不沉淀为失败经验）&#xa;F7：批量接口未实现（新任务基线，不沉淀为失败经验）" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="-1061" y="1141" width="600" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="KW8iGvbRUMhKwabHoLJ9-4" value="规则 v2 · 7 条 / 5 个标签&#xa;R1：整数分 + 输入校验  [protection]&#xa;R2：排除取消 / 零数量  [valid]&#xa;R3：小计 = 单价×数量 + 上限  [protection]&#xa;R4：可用券行 / 比例 / 余分  [rounding]&#xa;R5：先会员后券  [sequence]&#xa;R6：最终净额判运费  [net]&#xa;R7：无券 / 空单 / 全取消 / 封顶 / 输入  [protection]" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="-441" y="1141" width="620" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="KW8iGvbRUMhKwabHoLJ9-5" value="案例 fc_mx8p2i…；原订单 reg_mx8p2i6a…；会员 reg_mx8p6dk…；批量 reg_mx8pbbv…&#xa;候选 v1 pol_mx8p7na…（candidate，纯文字） → 生效 v2 pol_mx8p997…（active）；eval_mx8p9b5… pass；release_mx8p9c… active" style="text;html=1;fontSize=11;align=left;verticalAlign=middle;fontColor=#666666;" vertex="1" parent="1">
+          <mxGeometry x="-1061" y="1611" width="1200" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
