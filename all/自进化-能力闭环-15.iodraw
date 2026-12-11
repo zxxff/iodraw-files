@@ -258,7 +258,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="example01" name="01 例子：同一闭环">
-    <mxGraphModel dx="1541" dy="831" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="2850" math="0" shadow="0">
+    <mxGraphModel dx="1171" dy="631" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="2850" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -732,137 +732,137 @@
     </mxGraphModel>
   </diagram>
   <diagram id="case02" name="02 检查修复：客户导入">
-    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1060" math="0" shadow="0">
+    <mxGraphModel dx="1464" dy="789" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1060" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="T" value="02 检查修复：客户导入 · 逐轮记录" style="text;html=1;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="T" value="02 检查修复：客户导入 · 逐轮记录" style="text;html=1;fontSize=18;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
           <mxGeometry x="30" y="10" width="800" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="S" value="&lt;b&gt;案例：&lt;/b&gt;fc_mx2xm2na05f511e4（预置历史）&lt;br&gt;&lt;b&gt;规则：&lt;/b&gt;pol_mxajdof101271095（active）&lt;br&gt;&lt;b&gt;评测/发布：&lt;/b&gt;eval_mxajeg539c2aa33c pass；release_mxajej7qcfeedd47 active&lt;br&gt;&lt;b&gt;状态：&lt;/b&gt;completed；历史方法复用 + 合作方/多文件新回归" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;align=left;verticalAlign=top;fontSize=11;" vertex="1" parent="1">
+        <mxCell id="S" value="&lt;b&gt;案例：&lt;/b&gt;fc_mx2xm2na05f511e4（预置历史）&lt;br&gt;&lt;b&gt;规则：&lt;/b&gt;pol_mxajdof101271095（active）&lt;br&gt;&lt;b&gt;评测/发布：&lt;/b&gt;eval_mxajeg539c2aa33c pass；release_mxajej7qcfeedd47 active&lt;br&gt;&lt;b&gt;状态：&lt;/b&gt;completed；历史方法复用 + 合作方/多文件新回归" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;align=left;verticalAlign=top;fontSize=11;" parent="1" vertex="1">
           <mxGeometry x="30" y="50" width="1540" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="H0" value="轮次（会话）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="H0" value="轮次（会话）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
           <mxGeometry x="30" y="180" width="120" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="H1" value="发现 / 命中" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="H1" value="发现 / 命中" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
           <mxGeometry x="150" y="180" width="610" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="H2" value="新经验 / 回归" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="H2" value="新经验 / 回归" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
           <mxGeometry x="760" y="180" width="340" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="H3" value="新规则" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="H3" value="新规则" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
           <mxGeometry x="1100" y="180" width="330" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="H4" value="沉淀（经验/规则）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+        <mxCell id="H4" value="沉淀（经验/规则）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
           <mxGeometry x="1430" y="180" width="140" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="R0C0" value="R1（第1条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R0C0" value="R1（第1条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="30" y="210" width="120" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R0C1" value="原CSV 1/4 失败：001→1、姓名错列、D 取消计入&#xa;命中：预置历史 fc_mx2xm2na05f511e4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R0C1" value="原CSV 1/4 失败：001→1、姓名错列、D 取消计入&#xa;命中：预置历史 fc_mx2xm2na05f511e4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="150" y="210" width="610" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R0C2" value="无（预置历史）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R0C2" value="无（预置历史）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="760" y="210" width="340" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R0C3" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R0C3" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1100" y="210" width="330" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R0C4" value="经验：—；规则：—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R0C4" value="经验：—；规则：—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1430" y="210" width="140" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R1C0" value="R2（第1条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R1C0" value="R2（第1条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="30" y="320" width="120" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R1C1" value="原回归 1/4 失败；只记录，不改代码&#xa;命中：同一预置历史" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R1C1" value="原回归 1/4 失败；只记录，不改代码&#xa;命中：同一预置历史" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="150" y="320" width="610" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R1C2" value="无新案例；使用预置历史" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R1C2" value="无新案例；使用预置历史" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="760" y="320" width="340" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R1C3" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R1C3" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1100" y="320" width="330" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R1C4" value="经验：—；规则：—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R1C4" value="经验：—；规则：—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1430" y="320" width="140" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R2C0" value="R3（第1条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R2C0" value="R3（第1条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="30" y="430" width="120" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R2C1" value="原回归 5/0 通过；普通文件兼容&#xa;命中：同一经验" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R2C1" value="原回归 5/0 通过；普通文件兼容&#xa;命中：同一经验" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="150" y="430" width="610" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R2C2" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R2C2" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="760" y="430" width="340" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R2C3" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R2C3" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1100" y="430" width="330" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R2C4" value="经验：—；规则：—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R2C4" value="经验：—；规则：—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1430" y="430" width="140" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R3C0" value="R4（第2条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R3C0" value="R4（第2条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="30" y="540" width="120" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R3C1" value="1/4 → 4/4；010/011 正确；旧回归复检&#xa;命中：同一经验" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R3C1" value="1/4 → 4/4；010/011 正确；旧回归复检&#xa;命中：同一经验" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="150" y="540" width="610" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R3C2" value="无新案例；新增合作方回归 reg_mxajcboo093d956d" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R3C2" value="无新案例；新增合作方回归 reg_mxajcboo093d956d" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="760" y="540" width="340" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R3C3" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R3C3" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1100" y="540" width="330" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R3C4" value="经验：新增回归；规则：—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R3C4" value="经验：新增回归；规则：—" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1430" y="540" width="140" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R4C0" value="R5（第2条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R4C0" value="R5（第2条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="30" y="650" width="120" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R4C1" value="无新问题；5 项检查&#xa;命中：沿用同一经验" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R4C1" value="无新问题；5 项检查&#xa;命中：沿用同一经验" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="150" y="650" width="610" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R4C2" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R4C2" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="760" y="650" width="340" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R4C3" value="候选 pol_mxajdof101271095（candidate，未生效）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R4C3" value="候选 pol_mxajdof101271095（candidate，未生效）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1100" y="650" width="330" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R4C4" value="经验：—；规则：候选" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R4C4" value="经验：—；规则：候选" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1430" y="650" width="140" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R5C0" value="R6（第2条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R5C0" value="R6（第2条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="30" y="760" width="120" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R5C1" value="目标 0/3 → 3/3；guard 通过&#xa;命中：候选" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R5C1" value="目标 0/3 → 3/3；guard 通过&#xa;命中：候选" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="150" y="760" width="610" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R5C2" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R5C2" value="无" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="760" y="760" width="340" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R5C3" value="同一候选 eval_mxajeg539c2aa33c pass；release_mxajej7qcfeedd47 active" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R5C3" value="同一候选 eval_mxajeg539c2aa33c pass；release_mxajej7qcfeedd47 active" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1100" y="760" width="330" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R5C4" value="经验：—；规则：生效" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R5C4" value="经验：—；规则：生效" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1430" y="760" width="140" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R6C0" value="R7（第3条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R6C0" value="R7（第3条）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="30" y="870" width="120" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R6C1" value="0/4 → 4/4；021/022；跨文件原子；旧功能复检&#xa;命中：同一经验 + 规则" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R6C1" value="0/4 → 4/4；021/022；跨文件原子；旧功能复检&#xa;命中：同一经验 + 规则" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="150" y="870" width="610" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R6C2" value="无新案例；新增多文件回归 reg_mxajghaj1160b9d4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R6C2" value="无新案例；新增多文件回归 reg_mxajghaj1160b9d4" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="760" y="870" width="340" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R6C3" value="无新规则；采用 active 规则" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R6C3" value="无新规则；采用 active 规则" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1100" y="870" width="330" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="R6C4" value="经验：新增回归；规则：—（采用）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" vertex="1" parent="1">
+        <mxCell id="R6C4" value="经验：新增回归；规则：—（采用）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1430" y="870" width="140" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="F" value="说明：新增回归不等于新增案例；规则正文由模型在候选轮编写，标签/故障/guard 为预置评测材料。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#666666;" vertex="1" parent="1">
+        <mxCell id="F" value="说明：新增回归不等于新增案例；规则正文由模型在候选轮编写，标签/故障/guard 为预置评测材料。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=11;fontColor=#666666;" parent="1" vertex="1">
           <mxGeometry x="30" y="1000" width="1540" height="40" as="geometry" />
         </mxCell>
       </root>
@@ -1098,7 +1098,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="case05" name="05 单元测试：运费与积分">
-    <mxGraphModel dx="1464" dy="789" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1060" math="0" shadow="0">
+    <mxGraphModel dx="2928" dy="1578" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1060" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
