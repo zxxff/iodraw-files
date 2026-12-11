@@ -258,7 +258,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="example01" name="01 例子：同一闭环">
-    <mxGraphModel dx="1818" dy="1123" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="2850" math="0" shadow="0">
+    <mxGraphModel dx="1299" dy="802" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2200" pageHeight="2850" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -633,97 +633,97 @@
           <mxGeometry x="1420" y="1570" width="740" height="80" as="geometry" />
         </mxCell>
         <mxCell id="IDT" value="01 编号具体内容（fc / reg / pol / eval / release）" style="text;html=1;fontSize=14;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="1665" width="740" height="30" as="geometry" />
+          <mxGeometry x="2200" y="140.5" width="740" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IDH0" value="编号" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="1700" width="260" height="30" as="geometry" />
+          <mxGeometry x="2200" y="175.5" width="260" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IDH1" value="具体内容" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="1700" width="380" height="30" as="geometry" />
+          <mxGeometry x="2460" y="175.5" width="380" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IDH2" value="状态 / 结果" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=10;fontStyle=1;align=left;verticalAlign=middle;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="1700" width="100" height="30" as="geometry" />
+          <mxGeometry x="2840" y="175.5" width="100" height="30" as="geometry" />
         </mxCell>
         <mxCell id="IDR0C0" value="fc_mx8p2i6998ebf9ce" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="1730" width="260" height="110" as="geometry" />
+          <mxGeometry x="2200" y="205.5" width="260" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR0C1" value="经验案例（coding，task=dialog-order）：《结算未按有效商品与优惠后口径分阶段计算》；触发=订单含多数量/用券/运费门槛；根因=未过滤取消/零数量、未乘数量、券平均分、运费按券前；做法=整数分/有效行/比例分摊/券后净额；证据=0/6 失败" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="1730" width="380" height="110" as="geometry" />
+          <mxGeometry x="2460" y="205.5" width="380" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR0C2" value="evidence_recorded；源案例（3 个 reg 挂它）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="1730" width="100" height="110" as="geometry" />
+          <mxGeometry x="2840" y="205.5" width="100" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR1C0" value="fc_mx8p7a6a20acb19c" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="1840" width="260" height="110" as="geometry" />
+          <mxGeometry x="2200" y="315.5" width="260" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR1C1" value="独立保护案例（guard）：《编码结算策略需保护正确实现及原订单行为》；不是自然失败、不作为候选来源；用于验证规则不误伤正确实现和旧订单" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="1840" width="380" height="110" as="geometry" />
+          <mxGeometry x="2460" y="315.5" width="380" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR1C2" value="evidence_recorded；仅保护" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#999999;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="1840" width="100" height="110" as="geometry" />
+          <mxGeometry x="2840" y="315.5" width="100" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR2C0" value="reg_mx8p2i6a0124454f" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="1950" width="260" height="110" as="geometry" />
+          <mxGeometry x="2200" y="425.5" width="260" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR2C1" value="runner .demo/check.mjs；expected exit0 + PASS；6 项：小计/券分摊/余分/封顶/空单/非法输入" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="1950" width="380" height="110" as="geometry" />
+          <mxGeometry x="2460" y="425.5" width="380" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR2C2" value="0/6 → 6/6 通过" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="1950" width="100" height="110" as="geometry" />
+          <mxGeometry x="2840" y="425.5" width="100" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR3C0" value="reg_mx8p6dkf6205d818" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="2060" width="260" height="110" as="geometry" />
+          <mxGeometry x="2200" y="535.5" width="260" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR3C1" value="runner 回归核验.mjs member；expected exit0 + &quot;PASS 新编码功能固定验收通过&quot;；7 项：normal/empty/valid/sequence/net/rounding/protection" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="2060" width="380" height="110" as="geometry" />
+          <mxGeometry x="2460" y="535.5" width="380" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR3C2" value="0/7 → 7/7 通过" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="2060" width="100" height="110" as="geometry" />
+          <mxGeometry x="2840" y="535.5" width="100" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR4C0" value="reg_mx8pbbvrcb152a80" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="2170" width="260" height="110" as="geometry" />
+          <mxGeometry x="2200" y="645.5" width="260" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR4C1" value="runner 回归核验.mjs batch；expected exit0 + PASS；4 项：empty/independent/member/invalid；业务 58/1 → 64/7 = 71" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="2170" width="380" height="110" as="geometry" />
+          <mxGeometry x="2460" y="645.5" width="380" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR4C2" value="0/4 → 4/4 通过" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="2170" width="100" height="110" as="geometry" />
+          <mxGeometry x="2840" y="645.5" width="100" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR5C0" value="pol_mx8p7na2d186d5e0" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="2280" width="260" height="110" as="geometry" />
+          <mxGeometry x="2200" y="755.5" width="260" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR5C1" value="7 条文字：①整数分/输入 ②取消/零数量 ③小计×数量/上限 ④券比例/余分 ⑤先会员后券 ⑥最终净额运费 ⑦无券/空单/全取消/封顶/输入；无标签" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="2280" width="380" height="110" as="geometry" />
+          <mxGeometry x="2460" y="755.5" width="380" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR5C2" value="candidate，未发布" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="2280" width="100" height="110" as="geometry" />
+          <mxGeometry x="2840" y="755.5" width="100" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR6C0" value="pol_mx8p997xac84d2a5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="2390" width="260" height="110" as="geometry" />
+          <mxGeometry x="2200" y="865.5" width="260" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR6C1" value="同一 7 条 + 标签：①protection ②valid ③protection ④rounding ⑤sequence ⑥net ⑦protection" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="2390" width="380" height="110" as="geometry" />
+          <mxGeometry x="2460" y="865.5" width="380" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR6C2" value="active，已生效" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="2390" width="100" height="110" as="geometry" />
+          <mxGeometry x="2840" y="865.5" width="100" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR7C0" value="eval_mx8p9b5c2e01ca9f" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="2500" width="260" height="110" as="geometry" />
+          <mxGeometry x="2200" y="975.5" width="260" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR7C1" value="基线 normal+empty；候选 +protection/valid/rounding/sequence/net；目标 3 故障（取消行/会员前分券/折前运费）0/3→3/3；guard 通过；decision pass" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="2500" width="380" height="110" as="geometry" />
+          <mxGeometry x="2460" y="975.5" width="380" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR7C2" value="pass" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="2500" width="100" height="110" as="geometry" />
+          <mxGeometry x="2840" y="975.5" width="100" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR8C0" value="release_mx8p9c8zca320090" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1420" y="2610" width="260" height="110" as="geometry" />
+          <mxGeometry x="2200" y="1085.5" width="260" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR8C1" value="target .mobile-coder/rules/self-evolution-coding.mdc；before a4d0f0eb… → after 33aa5e37…；写入 v2 正文" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1680" y="2610" width="380" height="110" as="geometry" />
+          <mxGeometry x="2460" y="1085.5" width="380" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDR8C2" value="active" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=9;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="2060" y="2610" width="100" height="110" as="geometry" />
+          <mxGeometry x="2840" y="1085.5" width="100" height="110" as="geometry" />
         </mxCell>
         <mxCell id="IDN" value="fc = 经验案例；reg = 验证用例；pol = 规则版本；eval = 对照评测；release = 发布记录。完整规则正文见 .mobile-coder/rules/self-evolution-coding.mdc。" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontSize=9;fontColor=#666666;" parent="1" vertex="1">
           <mxGeometry x="1420" y="2740" width="740" height="40" as="geometry" />
