@@ -624,7 +624,7 @@
           <mxGeometry x="1480" y="1350" width="110" height="180" as="geometry" />
         </mxCell>
         <mxCell id="XR7C2" value="批量 0/4 → 4/4；58/1 → 64/7，合计 71；命中经验 + 规则 v2" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#999999;fontSize=10;align=left;verticalAlign=top;" parent="1" vertex="1">
-          <mxGeometry x="1738" y="1413" width="300" height="180" as="geometry" />
+          <mxGeometry x="1590" y="1350" width="300" height="180" as="geometry" />
         </mxCell>
         <mxCell id="XR7C3" value="经验：批量回归 reg_mx8pbbvrcb152a80；规则：—（采用 v2）" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=10;align=left;verticalAlign=top;" parent="1" vertex="1">
           <mxGeometry x="1890" y="1350" width="270" height="180" as="geometry" />
