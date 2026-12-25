@@ -70,6 +70,9 @@
         <mxCell id="oQvZQO7GxhYQDUwDTL91-23" value="说明" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="-90" y="790" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-24" value="文件信息" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-90" y="840" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
