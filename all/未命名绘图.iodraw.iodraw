@@ -70,7 +70,7 @@
         <mxCell id="oQvZQO7GxhYQDUwDTL91-23" value="任务说明" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="-90" y="820" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="oQvZQO7GxhYQDUwDTL91-24" value="补充文字/文件信息" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-24" value="文件信息" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="-90" y="870" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="oQvZQO7GxhYQDUwDTL91-25" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
@@ -94,7 +94,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="oQvZQO7GxhYQDUwDTL91-31" value="任务说明" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="560" y="820" width="60" height="30" as="geometry" />
+          <mxGeometry x="560" y="770" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="oQvZQO7GxhYQDUwDTL91-32" value="文件信息" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="560" y="860" width="60" height="30" as="geometry" />
