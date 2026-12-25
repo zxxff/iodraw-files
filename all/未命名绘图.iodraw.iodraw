@@ -19,7 +19,7 @@
             <mxPoint x="-160" y="660" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oQvZQO7GxhYQDUwDTL91-10" value="点击转交" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oQvZQO7GxhYQDUwDTL91-9">
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-10" value="点击转交，页面变成" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oQvZQO7GxhYQDUwDTL91-9">
           <mxGeometry x="0.0389" y="2" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
