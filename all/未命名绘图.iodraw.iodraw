@@ -13,6 +13,12 @@
         <mxCell id="oQvZQO7GxhYQDUwDTL91-6" value="处理" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-80" y="540" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-9" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-160" y="600" as="sourcePoint" />
+            <mxPoint x="10" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
