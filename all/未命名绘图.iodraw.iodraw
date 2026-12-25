@@ -73,6 +73,35 @@
         <mxCell id="oQvZQO7GxhYQDUwDTL91-24" value="文件信息" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="-90" y="870" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-25" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-450" y="700" width="610" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-26" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-430" y="730" width="230" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-27" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-100" y="730" width="240" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-28" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-170" y="850" as="sourcePoint" />
+            <mxPoint x="-130" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-29" value="转交" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oQvZQO7GxhYQDUwDTL91-28">
+          <mxGeometry x="-0.0278" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-30" value="转交对象选择" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-70" y="760" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-31" value="任务说明" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-80" y="840" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-32" value="文件信息" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-80" y="880" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
