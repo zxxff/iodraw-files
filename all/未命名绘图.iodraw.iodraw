@@ -59,10 +59,16 @@
             <mxPoint x="-140" y="840" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oQvZQO7GxhYQDUwDTL91-21" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oQvZQO7GxhYQDUwDTL91-20">
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-21" value="转交" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oQvZQO7GxhYQDUwDTL91-20">
           <mxGeometry x="-0.0278" y="-2" relative="1" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-22" value="转交对象" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-80" y="750" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="oQvZQO7GxhYQDUwDTL91-23" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-90" y="800" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
